@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Mobilemarket</string>
+    <string name="title_home">Home</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_notifications">Notifications</string>
+    <string name="post_item_button_text">Post Item</string>
+</resources>
