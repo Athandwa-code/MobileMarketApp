@@ -3,7 +3,7 @@ MobileMarketSearch
 Project Overview:
 MobileMarketSearch is an Android app that allows users to list items for sale and search for them by name. The app retrieves item data from a MySQL backend via PHP scripts and displays results in real-time. Users can see item names, prices, and ratings, with newer items appearing first.
 
-Key Features (My Role – Item List & Search):
+Key Features (My Role - Item List & Search):
 	•	Search by Name: Users can type in a search term and view matching items instantly.
 	•	Item List Display: Each item shows its name, price, and rating.
 	•	Newest Items First: The list sorts items so that the most recently added appear at the top.
